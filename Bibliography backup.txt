@@ -1,0 +1,18 @@
+
+@article{smith2020climate,
+  author    = {Smith, John A. and Doe, Jane},
+  title     = {The effects of climate change on agriculture},
+  journal   = {Journal of Environmental Science},
+  year      = {2020},
+  volume    = {45},
+  number    = {3},
+  pages     = {123--135},
+  doi       = {10.1016/j.envsci.2020.01.001}
+}
+
+@book{brown2019data,
+  author    = {Brown, Lisa M.},
+  title     = {Data Science for Beginners},
+  year      = {2019},
+  publisher = {O’Reilly Media}
+}

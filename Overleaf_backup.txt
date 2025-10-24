@@ -1,0 +1,51 @@
+\documentclass[12pt]{article}
+\usepackage[margin=1.25in]{geometry}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{mathptmx}
+\usepackage{amsmath}
+
+% APA 7th edition citation style
+\usepackage[style=apa, backend=biber]{biblatex}
+\DeclareLanguageMapping{english}{english-apa}
+
+% Load your bibliography file
+\addbibresource{references.bib}
+
+\title{Samuel Chung, 344 final report}
+\author{Samuel Chung}
+\date{October 2025}
+
+\begin{document}
+
+\maketitle
+
+\section*{Abstract}
+This project involves the analysis and optimization of the wing of a CESSNA 172 a small commercial aircraft often used for flight training. To achieve this, firstly, an aerodynamic analysis was performed on a NACA 2412 airfoil making sure to investigate different angles of attack. An optimal angle of attack (based on resulting lift and drag) was found to be \_. This value along with the pressure distributions found were then used to analyze the structural performance of the wing and compare the performance of and optimize different wing geometries. An optimal geometry was found to have a large spar and thick skin in order to achieve our structural performance goals. A thermal analysis was also conducted in order to investigate whether a wing would ice based on a heating applied to the spar of the wing. The results of this analysis showed that icing would occur on the wing and as such a different heating scheme was recommended.
+
+\tableofcontents
+\newpage
+
+
+
+\section{Introduction}
+
+\subsection{Project Objectives}
+This project revolves around the analysis of the thermal, structural and aerodynamic behavior of a small commercial aircraft, similar to a Cessna 172, which are commonly used in training and personal aviation. This project has three main objectives: to determine the geometry of a spar that minimizes the aircraft wing’s mass while remaining strong enough to be flight safe; to understand the temperature distribution across the wing and determine whether icing occurs; to determine the aerodynamic performance of the air foil at different angles of attack and compare it with the reference design. 
+
+\subsection{Data Used}
+For this project, several pieces of data were provided in order to fully define the problem. Firstly, the initial geometry of the wing was defined by a wingspan of 5m, with 5 ribs and a skin of thickness 0.5mm (this geometry will later be altered and optimized). The air foils of the wing were provided in the form of a dataset of points. These had a chord length of 1.6256m. The wing was analysed at an altitude of 1400m and a steady speed of 65m/s. In terms of thermal analysis, the spar was heated to a steady temperature of 323K and the ambient temperature of the air was at a constant 268K.
+\\
+\\
+Further to the provided values, each of the three analyses required additional data be setup and complete. The material used for this analysis is Aluminium 7075, for which properties were researched. Both a Reynold’s number, and film coefficient were calculated which required research to obtain key conditions at the altitude of 1400m (these values are detailed more in their relevant sections). Data was also collected from XFOIL, a popular program used for the analysis of air foils. This XFOIL data was used to validate the results of the aerodynamic analysis.
+
+\subsection{Simulation Approach}
+As previously mentioned, the analysis of the wing was carried out in three parts: thermal, structural, and aerodynamic analysis in order to effectively address each specific part of the wing in sufficient detail. The aerodynamic analysis involved using Computational Fluid Dynamics (CFD) to analyze the lift, drag, and pressure coefficients at different angles of attack. These results were subsequently compared, and at optimal angle of attack at which the lift was maximized and drag minimized was selected to optimize aerodynamic performance.
+\\
+\\
+The structural analysis was carried out to investigate whether the wing was safe and capable of withstanding the stress and staying within a suitable range of deformation values (\(<50\text{mm}\)). Different spar, skin and rib geometries were investigated paying close attention to the maximum deformation and weight, as well as ensuring the safety factor remained appropriate.
+\\\\
+A thermal analysis was conducted to investigate the temperature distribution across the wing as well as determine whether the wing would ice. The formation of ice on the wing is important to manage since it can making flying much more hazardous???
+
+\section{}
+
+\end{document}
